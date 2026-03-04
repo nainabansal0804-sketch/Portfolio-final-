@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<head>
+ 
+  <title> Portfolio </title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-brand">MyTechSpace</div>
+    <nav class="nav-links">
+      <a href="https://github.com/nainabansal0804-sketch" target="_blank"><i class="fab fa-github"></i> Github</a>
+      <a href="https://www.linkedin.com/in/naina-aggarwal-11752b220/" target="_blank"><i class="fab fa-linkedin"></i> Linkedin</a>
+      <a href="mailto:nainabansal0804@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Welcome! I am Naina Aggarwal</h1>
+      <p>I'm Passionate learner with a love for technology and creativity. Fearless in facing challenges, consistent in growth, and driven by the excitement of building meaningful digital experiences.</p>
+      <div class="hero-buttons">
+        <a href="#skills" class="btn"><i class="fas fa-code"></i> Skills</a>
+        <a href="#education" class="btn"><i class="fas fa-pencil-alt"></i> Educational Details</a>
+        <a href="#contact" class="btn"><i class="fas fa-envelope"></i> Contact</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="profile.jpeg" alt="Naina Aggarwal" />
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section" id="education">
+    <h2 class="section-title">Education Details</h2>
+    <hr class="section-hr"/>
+    <div class="education-card">
+      <div class="edu-left">
+        <img src="edu.png" alt="JIMS College" />
+        <div class="edu-label">
+          <strong>MCA (Master of Computer Applications)</strong>
+          <span>Jagan Institute of Management Studies</span>
+        </div>
+      </div>
+      <div class="edu-right">
+        <p>I am currently pursuing my <strong>Master of Computer Applications (MCA)</strong> from <strong>Jagan Institute of Management Studies (JIMS)</strong>, Rohini Sector-5, New Delhi.</p>
+        <p>Through this course, I am developing strong foundations in programming, web development, databases, data structures, operating systems, and modern software development practices. I am passionate about learning new technologies and applying them to build practical and innovative solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills">
+    <h2 class="section-title">Skills</h2>
+    <hr class="section-hr"/>
+    <div class="skills-list">
+      <p>1 Programming Skills: Python , C / C++ , Java</p>
+      <p>2 Web Development: HTML, CSS, JavaScript, Frameworks</p>
+      <p>3 Database Management: SQL</p>
+    </div>
+    <div class="skills-icons">
+      <div class="skill-card"><i class="devicon-html5-plain colored"></i><span>HTML</span></div>
+      <div class="skill-card"><i class="devicon-css3-plain colored"></i><span>CSS</span></div>
+      <div class="skill-card"><i class="devicon-javascript-plain colored"></i><span>JAVASCRIPT</span></div>
+      <div class="skill-card"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
+      <div class="skill-card"><i class="devicon-react-original colored"></i><span>React</span></div>
+    </div>
+  </section>
+
+  <!-- ===== HOBBY ===== -->
+  <section class="section" id="hobby">
+    <div class="section-header-row">
+      <h2 class="section-title">My Hobby</h2>
+      <button class="add-btn" onclick="toggleForm('addHobbyForm')">
+        <i class="fas fa-plus"></i> Add Hobby
+      </button>
+    </div>
+    <hr class="section-hr"/>
+
+    <!-- Add Hobby Form -->
+    <div class="add-form" id="addHobbyForm" style="display:none;">
+      <h3 class="form-heading"><i class="fas fa-paint-brush"></i> Add New Hobby</h3>
+      <label for="hobbyTitle">Hobby Title</label>
+      <input type="text" id="hobbyTitle" placeholder="e.g. Photography" />
+      <label for="hobbyDesc">Description</label>
+      <textarea id="hobbyDesc" rows="4" placeholder="Describe your hobby..."></textarea>
+      <div class="form-actions">
+        <button class="save-btn" onclick="saveHobby()"><i class="fas fa-check"></i> Save Hobby</button>
+        <button class="cancel-btn" onclick="toggleForm('addHobbyForm')"><i class="fas fa-times"></i> Cancel</button>
+      </div>
+    </div>
+
+    <!-- Hobby List -->
+    <div class="hobby-list" id="hobbyList">
+      <div class="hobby-item" id="hobby-1">
+        <div class="hobby-item-header">
+          <h3 class="hobby-title">MakeUp Freelancing</h3>
+          <button class="delete-btn" onclick="deleteItem('hobby-1', 'hobby')" title="Delete Hobby">
+            <i class="fas fa-trash"></i> Delete
+          </button>
+        </div>
+        <p>I specialize in creating looks that complement natural features while reflecting personal style — whether it's a soft, elegant daytime look or a bold, glamorous transformation for special occasions. My approach focuses on understanding each client's skin type, preferences, and comfort level to deliver flawless and long-lasting results.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="section-header-row">
+      <h2 class="section-title">Projects</h2>
+      <button class="add-btn" onclick="toggleForm('addProjectForm')">
+        <i class="fas fa-plus"></i> Add Project
+      </button>
+    </div>
+    <hr class="section-hr"/>
+
+    <!-- Add Project Form -->
+    <div class="add-form" id="addProjectForm" style="display:none;">
+      <h3 class="form-heading"><i class="fas fa-folder-plus"></i> Add New Project</h3>
+      <label for="projectTitle">Project Title</label>
+      <input type="text" id="projectTitle" placeholder="e.g. Weather App" />
+      <label for="projectDesc">Description</label>
+      <textarea id="projectDesc" rows="4" placeholder="Describe your project..."></textarea>
+      <label for="projectTech">Technologies Used</label>
+      <input type="text" id="projectTech" placeholder="e.g. React, Node.js, MongoDB" />
+      <div class="form-actions">
+        <button class="save-btn" onclick="saveProject()"><i class="fas fa-check"></i> Save Project</button>
+        <button class="cancel-btn" onclick="toggleForm('addProjectForm')"><i class="fas fa-times"></i> Cancel</button>
+      </div>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid" id="projectsGrid">
+      <div class="project-card" id="project-1">
+        <div class="project-card-header">
+          <h3>Tic-Tac-Toe Game</h3>
+          <button class="delete-btn small" onclick="deleteItem('project-1', 'project')" title="Delete Project">
+            <i class="fas fa-trash"></i>
+          </button>
+        </div>
+        <p>The game is played on a 3×3 grid where two players take turns marking spaces with "X" and "O". The objective is to place three marks in a horizontal, vertical, or diagonal row before the opponent. The program checks for winning conditions after every move and declares the winner or a draw accordingly.</p>
+        <p><strong>Technologies Used:</strong> JAVA</p>
+      </div>
+
+      <div class="project-card" id="project-2">
+        <div class="project-card-header">
+          <h3>Numerology-Calculator</h3>
+          <button class="delete-btn small" onclick="deleteItem('project-2', 'project')" title="Delete Project">
+            <i class="fas fa-trash"></i>
+          </button>
+        </div>
+        <p>The Numerology Calculator is a Java-based console application that calculates a person's numerology number using their Date of Birth (DOB). The program takes the full date of birth as input (DD/MM/YYYY format), adds all digits together, and reduces the total to a single digit (1–9). Based on the final number, it displays personality traits associated with that number.</p>
+        <p><strong>Technologies Used:</strong> JAVA</p>
+      </div>
+
+      <div class="project-card" id="project-3">
+        <div class="project-card-header">
+          <h3>Attendence With Facial Recognition</h3>
+          <button class="delete-btn small" onclick="deleteItem('project-3', 'project')" title="Delete Project">
+            <i class="fas fa-trash"></i>
+          </button>
+        </div>
+        <p>The Attendance System using Facial Recognition is an AI-based application that automatically marks attendance by identifying individuals through their facial features. Instead of manual attendance, the system captures live video through a webcam, detects faces in real time, and matches them with pre-stored images in the database. If a match is found, the system records the attendance along with date and time.</p>
+        <p><strong>Technologies Used:</strong> Python:lib(NumPy,Pandas),Date-Time,OpenCv</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Contact</h2>
+    <hr class="section-hr"/>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <p>Feel free to reach out to me for collaborations, project discussions, learning opportunities, or any professional queries. I am open to connect and explore new ideas in technology.</p>
+        <p><strong>Email:</strong> nainabansal0804@gmail.com</p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/naina-aggarwal-11752b220/" target="_blank">https://www.linkedin.com/in/naina-aggarwal-11752b220/</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/nainabansal0804-sketch" target="_blank">github.com/nainabansal0804-sketch</a></p>
+        <p><strong>Location:</strong> New Delhi, India</p>
+      </div>
+      <div class="contact-form">
+        <label for="cname">Name</label>
+        <input type="text" id="cname" placeholder="Your Name" />
+        <label for="cemail">Email</label>
+        <input type="email" id="cemail" placeholder="Your Email" />
+        <label for="cmessage">Message</label>
+        <textarea id="cmessage" rows="6" placeholder="Write your message here..."></textarea>
+        <button class="send-btn" onclick="sendMessage()">Send Message</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; 2025 Naina Aggarwal &mdash; MyTechSpace. All rights reserved.</p>
+    <p class="footer-datetime" id="footer-datetime"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
